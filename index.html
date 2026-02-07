@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hand Gesture 3D Particles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Webcam View (Hidden) -->
+    <video id="webcam" autoplay playsinline></video>
+    
+    <!-- Instruction Overlay -->
+    <div id="ui">
+        Pinch to Scale | Move Hand to Rotate | Close Fist to Change Shape
+    </div>
+
+    <!-- Three.js Canvas -->
+    <canvas id="canvas3d"></canvas>
+
+    <!-- Import Maps for Three.js -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+
+    <!-- MediaPipe Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.0"></script>
+    
+    <script type="module" src="script.js"></script>
+</body>
+</html>
